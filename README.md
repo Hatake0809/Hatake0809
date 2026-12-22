@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-narrow.svg">
   <img src="assets/header.svg" width="100%" alt="Yahya Altun, Computer Engineer">
 </picture>
+</p>
 
 I build things to learn how they work: machine learning for network security, desktop tools, mobile apps and small games.
 
@@ -45,19 +47,23 @@ I build things to learn how they work: machine learning for network security, de
 
 ## GitHub Stats
 
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stats-narrow.svg">
   <img src="assets/stats.svg" width="100%" alt="Public repositories and languages by code size">
 </picture>
+</p>
 
 ## My Projects
 
+<p>
 <a href="https://github.com/Hatake0809/Anomaly-Detection-System">
   <picture>
   <source media="(max-width: 600px)" srcset="assets/anomaly-narrow.svg">
   <img src="assets/anomaly.svg" width="100%" alt="Anomaly Detection System. F1 scores: Random Forest 0.996, XGBoost 0.995, LightGBM 0.991, Logistic Regression 0.523, Isolation Forest 0.004">
   </picture>
 </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Hatake0809/Kresbasvurudegerlendirme"><img src="assets/kindergarten.svg" width="400" alt="Kindergarten Applications"></a>
