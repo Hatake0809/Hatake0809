@@ -8,15 +8,15 @@
 <clipPath id="r"><rect x="24" y="184" width="372" height="16" rx="8"/></clipPath><g clip-path="url(#r)">
 <rect x="24.0" y="184" width="145.3" height="16" fill="#ff9a4d"/>
 <rect x="168.8" y="184" width="128.3" height="16" fill="#ffd166"/>
-<rect x="296.6" y="184" width="48.6" height="16" fill="#c5b5ff"/>
-<rect x="344.7" y="184" width="32.0" height="16" fill="#7cc4ee"/>
-<rect x="376.2" y="184" width="18.2" height="16" fill="#f09ab5"/>
+<rect x="296.6" y="184" width="48.5" height="16" fill="#c5b5ff"/>
+<rect x="344.6" y="184" width="32.0" height="16" fill="#7cc4ee"/>
+<rect x="376.1" y="184" width="18.3" height="16" fill="#f09ab5"/>
 <rect x="393.9" y="184" width="2.6" height="16" fill="#92929e"/>
 </g>
 <circle cx="30" cy="229" r="6" fill="#ff9a4d"/>
 <text x="44" y="234" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#fff">HTML 38.9%</text>
 <circle cx="216" cy="229" r="6" fill="#ffd166"/>
-<text x="230" y="234" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#fff">Python 34.4%</text>
+<text x="230" y="234" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#fff">Python 34.3%</text>
 <circle cx="30" cy="263" r="6" fill="#c5b5ff"/>
 <text x="44" y="268" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#fff">C# 12.9%</text>
 <circle cx="216" cy="263" r="6" fill="#7cc4ee"/>
