@@ -1,25 +1,34 @@
-name: Update stats
+name: Update orbit stats
 
 on:
   schedule:
-    - cron: "17 5 * * 1"
+    - cron: "17 3 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/stats.yml"]
 
 permissions:
   contents: write
 
+concurrency: stats
+
 jobs:
-  stats:
+  draw:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/stats.py
+      - name: Draw the SVG
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: |
-          git add assets/stats.svg assets/stats-narrow.svg
-          git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update stats"
-          git push
+        run: python3 scripts/stats.py "$RUNNER_TEMP/orbit-stats.svg"
+      # The stats branch holds one commit with one file, so main stays clean.
+      - name: Publish to the stats branch
+        run: |
+          git checkout --orphan stats-new
+          git rm -rfq .
+          cp "$RUNNER_TEMP/orbit-stats.svg" .
+          git add orbit-stats.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update orbit stats"
+          git push -f origin HEAD:stats

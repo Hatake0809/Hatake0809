@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 268" role="img" aria-label="Paint 2.0">
-<rect width="420" height="260" rx="12" fill="#522630"/>
-<rect x="30" y="30" width="62" height="62" rx="4" fill="none" stroke="#ff9f9f" stroke-width="5"/><circle cx="142" cy="61" r="32" fill="#ffd9a0"/><path d="M194 92l34 -60l34 60z" fill="none" stroke="#8fc7f0" stroke-width="5" stroke-linejoin="round"/><path d="M284 84c16 -46 30 -46 38 -18s18 22 30 -8" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M352 58l22 -34l12 8l-22 34l-14 6z" fill="#ff9f9f"/>
-<text x="24" y="160" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff">Paint 2.0</text>
-<text x="24" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#e3e6e4">A drawing app that also plays music.</text>
-<text x="24" y="207" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#e3e6e4">My first software project.</text>
-<text x="24" y="237" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffb3b3">C#, Windows Forms</text>
-</svg>
